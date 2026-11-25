@@ -29,7 +29,7 @@ Canonical: https://manithj.github.io/
 
 ## Previous work
 - Neuralgap, Foundation AI Researcher (Nov 2025 - Aug 2026): foundation model research on protein-ligand binding affinity and pose confidence estimation; multi-engine docking pipelines integrating AutoDock Vina, DiffDock and Boltz-2; agentic architectures with memory, planning and tool-use orchestration.
-- Augustory Corp., Machine Learning Engineer (May 2024 - Nov 2025), Arizona, USA (remote): GraphRAG enterprise retrieval pipeline on Neo4j; data-ingestion pipelines with 36% faster processing and 16% better retrieval accuracy; real-time conversational agent using Whisper and WebRTC.
+- Augustory Corp., Machine Learning Engineer (Mar 2025 - Dec 2025), Arizona, USA (remote): GraphRAG enterprise retrieval pipeline on Neo4j; data-ingestion pipelines with 36% faster processing and 16% better retrieval accuracy; real-time conversational agent using Whisper and WebRTC.
 - Freelance developer, data science and machine learning (2023 - 2025).
 
 ## Verified links
