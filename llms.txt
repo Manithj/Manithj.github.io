@@ -70,6 +70,8 @@ Canonical: https://manithj.github.io/
 - President Scout Award, World Organization of the Scout Movement
 
 ## Invited talks
+- Industry session speaker, AI in Healthcare session, ICCMM 2026, Department of Mathematics, University of Colombo (13 Nov 2026): "AI for Gene Therapy," on AI-driven capsid design for gene therapy delivery.
+- Guest speaker, DevXplore 2.0 Session 04, Software Engineering Society (SESOC), The Open University of Sri Lanka: "Leveraging AI Tools for Effective Problem Solving."
 - Guest speaker, IEEEXtreme 19.0 Workshop: "Utilizing Generative AI to Accelerate Problem Solving."
 - Guest speaker, IEEEXtreme 18.0 Awareness Session: team strategies behind a top-10 national ranking.
 

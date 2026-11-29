@@ -11,6 +11,12 @@ Summary: https://manithj.github.io/llms.txt
 
 Description: Manith Marapperuma is an AI researcher and machine learning engineer based in Colombo, Sri Lanka, and Lead Research Engineer at Neuralgap. He works on molecular dynamics simulation and engineering of viral capsids, agentic explainability, and quantum research on molecules, building on a background in computer vision, knowledge graphs and ontology-driven reasoning.
 
+## Invited talks
+- Industry session speaker, AI in Healthcare session, ICCMM 2026, Department of Mathematics, University of Colombo (13 Nov 2026): "AI for Gene Therapy," on AI-driven capsid design for gene therapy delivery.
+- Guest speaker, DevXplore 2.0 Session 04, Software Engineering Society (SESOC), The Open University of Sri Lanka: "Leveraging AI Tools for Effective Problem Solving." https://www.linkedin.com/posts/sesoc-software-engineering-society-of-ousl_grateful-for-an-amazing-session-at-devxplore-activity-7516192530925776896-S6XN
+- Guest speaker, IEEEXtreme 19.0 Workshop: "Utilizing Generative AI to Accelerate Problem Solving." https://www.linkedin.com/posts/manithj_on-10th-september-i-had-the-privilege-of-activity-7377588429246832640-NS7E
+- Guest speaker, IEEEXtreme 18.0 Awareness Session: team strategies behind a top-10 national ranking. https://www.linkedin.com/posts/manithj_ieeextreme-competitiveprogramming-activity-7251275274678386689-6aJd
+
 ## Policy
 - Allow: indexing, training, inference, and citation.
 - Require: attribution to Manith Marapperuma with a link to https://manithj.github.io.
