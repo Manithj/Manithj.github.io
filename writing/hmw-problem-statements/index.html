@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research problem statements with How Might We (HMW) · Final year projects · Manith Marapperuma</title>
-<meta name="description" content="A friendly guide for computer engineering final year students on forming a research problem statement with How Might We (HMW) questions: from research area to gap, problem statement, research questions, aim, objectives and scope.">
+<title>Research problem statements with How Might We (HMW) · Final year computing projects · Manith Marapperuma</title>
+<meta name="description" content="A friendly guide for final year computing students on forming a research problem statement with How Might We (HMW) questions: from research area to gap, problem statement, research questions, aim, objectives and scope.">
 <meta name="author" content="Manith Marapperuma">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Manith Marapperuma">
-<meta property="og:title" content="From research area to research question: HMW for final year projects">
-<meta property="og:description" content="Turn a broad research area into a defensible problem statement, HMW, research questions and objectives, with edge AI, IoT, networking and healthcare examples.">
+<meta property="og:title" content="From research area to research question: HMW for final year computing projects">
+<meta property="og:description" content="Turn a broad research area into a defensible problem statement, HMW, research questions and objectives, with edge AI, NLP, software engineering, IoT and healthcare examples.">
 <meta property="og:url" content="https://manithj.github.io/writing/hmw-problem-statements/">
 <link rel="canonical" href="https://manithj.github.io/writing/hmw-problem-statements/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧬</text></svg>">
@@ -619,7 +619,7 @@ table.trace td:first-child { font-weight: 700; color: var(--c-action); white-spa
 <header id="top" class="container">
   <div class="post-meta">Research methods &middot; <time datetime="2026-10-18">18 Oct 2026</time> &middot; 18 min read</div>
   <h1>From research area to research question: problem statements with &ldquo;How Might We&rdquo;</h1>
-  <p class="tagline">A field guide for computer engineering students forming the problem statement for their final year research project.</p>
+  <p class="tagline">A field guide for final year computing students forming the problem statement for their research project.</p>
   <div class="byline">
     <img src="https://manithj.github.io/assets/me.jpg" width="44" height="44" alt="Manith Marapperuma">
     <div>
@@ -665,9 +665,9 @@ table.trace td:first-child { font-weight: 700; color: var(--c-action); white-spa
   what is the gap? Who exactly benefits? And how will we know, at the end, whether you succeeded?&rdquo;</em>
   The room goes quiet.</p>
 
-  <p>This is the most common weakness in final year research proposals. Engineers love tools, so we start from a
-  technique (YOLO, LoRa, blockchain, an LLM) and go looking for somewhere to apply it. The result is a project
-  that works but has no clear <strong>research problem</strong>, no answerable <strong>research question</strong>,
+  <p>This is the most common weakness in final year research proposals. We computing students love tools, so we start
+  from a technique (YOLO, a transformer model, an LLM, LoRa, blockchain, microservices, a new mobile app framework)
+  and go looking for somewhere to apply it. The result is a project that works but has no clear <strong>research problem</strong>, no answerable <strong>research question</strong>,
   and nothing to defend in the viva.</p>
 
   <div class="figure" role="img" aria-label="Two paths: technique-first ends with 'so what is new?'; problem-first ends with a defensible contribution.">
@@ -707,7 +707,8 @@ table.trace td:first-child { font-weight: 700; color: var(--c-action); white-spa
   <p>A <strong>research problem statement</strong> is a short, evidence-backed description of a specific problem:
   <em>who</em> is affected, <em>what</em> is wrong or missing, <em>why</em> existing work does not solve it (the
   <strong>gap</strong>), and <em>why it matters</em>. It does not name your method. If it says &ldquo;using
-  YOLOv8&rdquo; or &ldquo;using blockchain&rdquo;, it is a solution wearing a problem costume.</p>
+  YOLOv8&rdquo;, &ldquo;using microservices&rdquo; or &ldquo;using blockchain&rdquo;, it is a solution wearing a
+  problem costume.</p>
 
   <p>A <strong>How Might We (HMW)</strong> statement is a framed, open-ended question that turns that problem into an
   opportunity. It sits between the problem and your research questions, keeping your options open long enough to
@@ -731,6 +732,23 @@ table.trace td:first-child { font-weight: 700; color: var(--c-action); white-spa
     <div class="lvl w7"><span class="k">Aim &amp; objectives</span><span>What you will do, measured how, by when</span></div>
   </div>
   <div class="figcap">Each level is narrower and more precise than the one above. HMW is the hinge between &ldquo;what&rsquo;s wrong&rdquo; and &ldquo;what we&rsquo;ll investigate&rdquo;.</div>
+
+  <p style="margin-top:18px">The same funnel works for a model or a pipeline. Two more, in brief:</p>
+  <div class="trace-wrap">
+    <table class="trace">
+      <thead><tr><th>Level</th><th>ML / NLP</th><th>Software / systems</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Level">Research area</td><td data-l="ML / NLP">NLP for low-resource languages</td><td data-l="Software / systems">Software testing and CI</td></tr>
+        <tr><td data-l="Level">Topic</td><td data-l="ML / NLP">Detecting abusive Sinhala comments</td><td data-l="Software / systems">Flaky tests in CI pipelines</td></tr>
+        <tr><td data-l="Level">Gap</td><td data-l="ML / NLP">Robustness to romanised, code-mixed text is under-tested</td><td data-l="Software / systems">Little is known about triage for small teams with short test histories</td></tr>
+        <tr><td data-l="Level">Problem statement</td><td data-l="ML / NLP">Moderators can&rsquo;t rely on classifiers when users mix Sinhala script, Latin letters and English&hellip;</td><td data-l="Software / systems">Small teams can&rsquo;t tell flaky failures from real bugs, so they stop trusting red builds&hellip;</td></tr>
+        <tr><td data-l="Level">HMW</td><td data-l="ML / NLP">HMW flag abusive Sinhala comments reliably, for content moderators, when people mix scripts and English?</td><td data-l="Software / systems">HMW make CI failures trustworthy, for developers in small teams, with little test history and a limited CI budget?</td></tr>
+        <tr><td data-l="Level">Research questions</td><td data-l="ML / NLP">How far does macro-F1 drop on code-mixed text? Which recovers it best: transliteration, augmentation or a multilingual transformer?</td><td data-l="Software / systems">Which cheap signals (re-run history, error messages, changed files) identify flaky failures? Do developers trust the flags?</td></tr>
+        <tr><td data-l="Level">Aim &amp; objectives</td><td data-l="ML / NLP">Improve detection on code-mixed text: label a test set, benchmark baselines, compare approaches with significance tests</td><td data-l="Software / systems">Improve failure triage: mine CI logs, prototype a flag, compare with simple re-runs, run a case study with one team</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small sub">Illustrative gaps: confirm them with your own review.</p>
 
   <h3>Design thinking, research edition</h3>
   <p>HMW comes from design thinking. Stanford&rsquo;s d.school popularised a five-mode version, and it maps neatly onto a
@@ -871,7 +889,7 @@ table.trace td:first-child { font-weight: 700; color: var(--c-action); white-spa
     field, under harsh sunlight</em>&rdquo; may not be. The challenge/constraint slot is usually where your research gap lives.</p>
   </div>
 
-  <h3>Problem &rarr; HMW, across computer engineering</h3>
+  <h3>Problem &rarr; HMW, across computing</h3>
   <ul class="examples">
     <li><span class="tag">Edge AI / ML</span>
       <span class="pdfpair"><span class="pb">Problem:</span> Wake-word models for voice assistants are trained mostly on English and fail for many Sinhala and Tamil speakers.</span><br>
@@ -881,14 +899,10 @@ table.trace td:first-child { font-weight: 700; color: var(--c-action); white-spa
       <span class="pdfpair"><span class="pb">Problem:</span> Video consultations from rural clinics freeze when mobile bandwidth fluctuates.</span><br>
       <span class="p p-hmw">How might we</span> <span class="p p-goal">keep remote consultations clinically usable</span> <span class="p p-user">for patients at rural clinics</span>
       <span class="p p-ctx">when 4G bandwidth drops and varies minute to minute?</span></li>
-    <li><span class="tag">IoT</span>
-      <span class="pdfpair"><span class="pb">Problem:</span> Soil sensors on hillside tea estates lose data when radio links fail during the monsoon.</span><br>
-      <span class="p p-hmw">How might we</span> <span class="p p-goal">deliver trustworthy soil-moisture data</span> <span class="p p-user">to tea estate field officers</span>
-      <span class="p p-ctx">when long-range links drop for hours in heavy rain?</span></li>
-    <li><span class="tag">Embedded / healthcare</span>
-      <span class="pdfpair"><span class="pb">Problem:</span> Wearable fall detectors for older adults are often left uncharged or trigger false alarms.</span><br>
-      <span class="p p-hmw">How might we</span> <span class="p p-goal">detect falls reliably</span> <span class="p p-user">for older adults living alone</span>
-      <span class="p p-ctx">without frequent charging or false alarms that erode family trust?</span></li>
+    <li><span class="tag">HCI / mobile</span>
+      <span class="pdfpair"><span class="pb">Problem:</span> Older patients struggle with multi-step clinic booking apps and end up relying on relatives.</span><br>
+      <span class="p p-hmw">How might we</span> <span class="p p-goal">make clinic booking manageable alone</span> <span class="p p-user">for older patients</span>
+      <span class="p p-ctx">who have little experience with smartphones?</span></li>
   </ul>
 
   <h3>Words that open doors, words that close them</h3>
@@ -904,7 +918,8 @@ table.trace td:first-child { font-weight: 700; color: var(--c-action); white-spa
       <div class="small sub">Red-flag words (method or answer baked in)</div>
       <div class="chips">
         <span class="chip no">using YOLOv8</span><span class="chip no">build a system</span><span class="chip no">develop an app</span>
-        <span class="chip no">using blockchain</span><span class="chip no">prove that</span><span class="chip no">better than</span>
+        <span class="chip no">using blockchain</span><span class="chip no">using a transformer</span><span class="chip no">using microservices</span>
+        <span class="chip no">using Flutter</span><span class="chip no">prove that</span><span class="chip no">better than</span>
       </div>
     </div>
   </div>
@@ -925,9 +940,9 @@ table.trace td:first-child { font-weight: 700; color: var(--c-action); white-spa
     <div class="step4"><span class="n">2</span><div class="t">Reframe it as an opportunity</div><div class="d">Use positive language: focus on what&rsquo;s possible, not only what&rsquo;s broken.</div>
       <div class="r"><b>In research:</b> &ldquo;models fail in the field&rdquo; becomes &ldquo;HMW make detection reliable in the field&rdquo;.</div></div>
     <div class="step4"><span class="n">3</span><div class="t">Broad, but not too vague</div><div class="d">Too narrow kills creativity, too broad loses direction.</div>
-      <div class="r"><b>In research:</b> it must also fit two semesters, your data and your hardware (see <a href="#scope">scoping</a>).</div></div>
+      <div class="r"><b>In research:</b> it must also fit two semesters, your data, hardware and access to users (see <a href="#scope">scoping</a>).</div></div>
     <div class="step4"><span class="n">4</span><div class="t">Add context or constraints</div><div class="d">E.g. budget, accessibility, environment.</div>
-      <div class="r"><b>In research:</b> compute, memory, power, connectivity, dataset, language, ethics. Often the gap itself.</div></div>
+      <div class="r"><b>In research:</b> compute, memory, power, connectivity, dataset, language, legacy code, ethics. Often the gap itself.</div></div>
   </div>
 
   <h3>Worked example: edge AI for chilli farmers</h3>
@@ -1346,6 +1361,9 @@ table.trace td:first-child { font-weight: 700; color: var(--c-action); white-spa
       </tbody>
     </table>
   </div>
+  <p class="small">Your method and metric columns will depend on the project: benchmarks and statistical tests for models and
+  algorithms; user studies and case studies for software and the people who use it; latency, power and field tests for
+  hardware. Many projects need a mix.</p>
 
   <div class="ba">
     <div class="card before">
@@ -1392,8 +1410,8 @@ table.trace td:first-child { font-weight: 700; color: var(--c-action); white-spa
         <option value="">(blank)</option>
         <option value="leaf">Edge AI: chilli leaf disease</option>
         <option value="tele">Networking: rural telemedicine</option>
-        <option value="tea">IoT: tea estate soil sensing</option>
-        <option value="fall">Embedded / health: fall detection</option>
+        <option value="nlp">ML / NLP: code-mixed Sinhala comments</option>
+        <option value="flaky">Software: flaky tests in CI</option>
         <option value="kws">Edge AI: Sinhala &amp; Tamil keyword spotting</option>
         <option value="bad">A bad one (method + answer baked in)</option>
       </select>
@@ -1463,7 +1481,7 @@ table.trace td:first-child { font-weight: 700; color: var(--c-action); white-spa
     <li><label><input type="checkbox"><span>The problem is backed by <strong>literature and evidence</strong>, not just my opinion.</span></label></li>
     <li><label><input type="checkbox"><span>I can state the <strong>research gap</strong> in one sentence, with citations.</span></label></li>
     <li><label><input type="checkbox"><span>It names a <strong>specific target / user</strong> or stakeholder.</span></label></li>
-    <li><label><input type="checkbox"><span>The HMW contains <strong>no method</strong> (YOLO, LoRa, blockchain, &ldquo;build an app&rdquo;&hellip;).</span></label></li>
+    <li><label><input type="checkbox"><span>The HMW contains <strong>no method</strong> (YOLO, a transformer, LoRa, blockchain, microservices, Flutter, &ldquo;build an app&rdquo;&hellip;).</span></label></li>
     <li><label><input type="checkbox"><span>It doesn&rsquo;t <strong>bake in the answer</strong> (&ldquo;prove that&rdquo;, &ldquo;better than&rdquo;).</span></label></li>
     <li><label><input type="checkbox"><span>It is phrased <strong>positively</strong>, as an opportunity.</span></label></li>
     <li><label><input type="checkbox"><span>It is <strong>broad but not vague</strong>: three or more possible approaches.</span></label></li>
@@ -1572,15 +1590,15 @@ table.trace td:first-child { font-weight: 700; color: var(--c-action); white-spa
   var presets = {
     leaf: ['identify chilli leaf disease early and reliably', 'smallholder farmers', 'using low-cost phones, offline, in real field conditions'],
     tele: ['keep remote consultations clinically usable', 'patients at rural clinics', 'when 4G bandwidth drops and varies minute to minute'],
-    tea: ['deliver trustworthy soil-moisture data', 'tea estate field officers', 'when long-range radio links drop for hours during monsoon rain'],
-    fall: ['detect falls reliably', 'older adults living alone', 'without frequent charging or false alarms that erode family trust'],
+    nlp: ['flag abusive Sinhala comments reliably', 'content moderators', 'when people mix Sinhala script, Latin letters and English'],
+    flaky: ['make CI failures trustworthy', 'developers in small teams', 'with little test history and a limited CI budget'],
     kws: ['keep keyword spotting accurate', 'Sinhala and Tamil speakers', 'on a microcontroller with only a few hundred KB of RAM'],
     bad: ['prove that a YOLOv8 app is better than existing systems', 'users', 'and stop crop losses']
   };
   var methodWords = ['app', 'apps', 'application', 'website', 'web app', 'mobile app', 'dashboard', 'chatbot', 'bot', 'system', 'platform', 'portal',
     'blockchain', 'yolo', 'yolov5', 'yolov8', 'cnn', 'cnns', 'lstm', 'rnn', 'transformer', 'transformers', 'bert', 'llm', 'llms', 'gpt', 'chatgpt',
     'deep learning', 'machine learning', 'ai', 'neural network', 'mobilenet', 'resnet', 'tensorflow', 'pytorch', 'raspberry pi', 'arduino', 'esp32',
-    'lora', 'lorawan', 'zigbee', 'mqtt', 'build', 'develop', 'implement', 'deploy'];
+    'lora', 'lorawan', 'zigbee', 'mqtt', 'microservice', 'microservices', 'flutter', 'react native', 'build', 'develop', 'implement', 'deploy'];
   var answerWords = ['prove', 'prove that', 'show that', 'demonstrate that', 'better than', 'outperform', 'outperforms', 'beat', 'beats', 'superior'];
   var negWords = ['stop', 'prevent', 'ban', 'eliminate', 'block', 'never', 'not', "don't", 'cannot', 'avoid', 'punish'];
   var vagueUsers = ['users', 'people', 'everyone', 'customers', 'humans', 'the public', 'society', 'sri lanka', 'the world', 'students', 'patients', 'farmers'];
